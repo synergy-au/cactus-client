@@ -6,7 +6,7 @@ CACTUS_CLIENT_VERSION = version("cactus-client")
 CACTUS_TEST_DEFINITIONS_VERSION = version("cactus-test-definitions")
 ENVOY_SCHEMA_VERSION = version("envoy-schema")
 
-MIME_TYPE_SEP2 = "application/sep+xml"
+MIME_TYPE_SEP2 = "application/sep+xml;csipaus=1.3-beta_storage"
 MIME_TYPE_JSON = "application/json"
 
 CSIPAUS_WELL_KNOWN_PATH = "/.well-known/csipaus"
